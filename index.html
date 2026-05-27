@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Bizarre Adventure</title>
+    <script src="./lib/phaser.js"></script>
+    <!-- Shared modules loaded before scenes that depend on them -->
+    <script src="./src/Player.js"></script>
+    <script src="./src/BaseLevel.js"></script>
+    <!-- Scenes loaded before main.js which registers them -->
+    <script src="./src/Scenes/Load.js"></script>
+    <script src="./src/Scenes/Menu.js"></script>
+    <script src="./src/Scenes/Level1.js"></script>
+    <script src="./src/Scenes/Level2.js"></script>
+    <script src="./src/Scenes/Win.js"></script>
+    <script src="./src/main.js"></script>
+    <style>
+        html, body {
+            margin: 0;
+            height: 100%;
+        }
+        body {
+            display: flex;
+            justify-content: center;  /* horizontal centering */
+            align-items: center;      /* vertical centering */
+            min-height: 100vh;
+            background: #1a1a1a;       /* optional: dark backdrop around the game */
+        }
+    </style>
+</head>
+<body>
+    <div id="phaser-game"></div>
+    <span id="description"></span>
+</body>
+</html>
